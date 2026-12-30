@@ -1,0 +1,4 @@
+Họ tên: Ngọc Nam
+Nhóm: Thực tập Nhóm 1
+Mục tiêu tuần 1: Làm chủ Git, NestJS/Next.js và DummyJSON Auth
+
